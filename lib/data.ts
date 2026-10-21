@@ -36,6 +36,19 @@ export interface CurrentlyItem {
 
 export const projects: Project[] = [
   {
+    title: "Nana Herbiotics",
+    type: "Web App",
+    year: "2026",
+    stack: ["React", "TypeScript", "Vite", "Supabase", "PostgreSQL", "Tailwind CSS", "Zustand"],
+    description:
+      "E-commerce storefront for a Pakistani herbal personal-care brand, with a persistent cart, product quick view, and Cash on Delivery checkout that sends validated orders straight to WhatsApp. Includes a Supabase-backed review system secured with row-level security and spring-driven 3D product motion.",
+    highlight: "Live client project · Mobile-first COD storefront",
+    links: [
+      { label: "Live", href: "https://nana-herbiotics.vercel.app" },
+      { label: "GitHub", href: "https://github.com/sa1ffffff/nana-herbiotics-client" }
+    ]
+  },
+  {
     title: "SubtrakX",
     type: "Web App",
     year: "2026",
