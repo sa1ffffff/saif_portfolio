@@ -105,12 +105,22 @@ export const experiences: ExperienceItem[] = [
     ]
   },
   {
-    date: "December 2024 – June 2025",
-    title: "Technical Specialist · SquareTrade-Allstate",
+    date: "June 2026 – October 2026",
+    title: "SMB Account Manager · Zones LLC",
     location: "Islamabad, Pakistan",
     details: [
-      "Triaged and resolved 50+ inbound appliance insurance claims daily.",
-      "Collaborated with cross-functional teams on escalated cases."
+      "Partnered with onboarding, support, and product teams to troubleshoot account issues for US customers.",
+      "Converted multiple prospects into customers by translating their needs into clear solutions."
+    ],
+    skills: ["Account Management", "Cross-functional Collaboration", "Customer Success"]
+  },
+  {
+    date: "January 2025 – September 2025",
+    title: "Technical Specialist · IBEX Global (Allstate)",
+    location: "Islamabad, Pakistan",
+    details: [
+      "Resolved inbound appliance insurance claims with root cause analysis and clear repair/replacement guidance.",
+      "Owned end-to-end case management for escalated claims through structured troubleshooting workflows."
     ],
     skills: ["Customer Service", "Technical Communication", "Agile Problem Solving"]
   }
