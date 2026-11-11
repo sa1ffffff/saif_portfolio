@@ -116,7 +116,7 @@ export const experiences: ExperienceItem[] = [
   },
   {
     date: "January 2025 – September 2025",
-    title: "Technical Specialist · IBEX Global (Allstate)",
+    title: "Technical Specialist · Allstate",
     location: "Islamabad, Pakistan",
     details: [
       "Resolved inbound appliance insurance claims with root cause analysis and clear repair/replacement guidance.",

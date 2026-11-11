@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { GraduationCap, Sparkles, Code2, Users, Layers, Brain } from "lucide-react";
+import { GraduationCap, Sparkles, Code2, Users, Layers, Brain, Briefcase } from "lucide-react";
 import { useState } from "react";
 import { aboutTechStacks } from "@/lib/data";
 import { playHapticClick } from "@/lib/sound";
@@ -10,7 +10,7 @@ import { appleFadeUpItem, appleStaggerContainer } from "@/lib/springs";
 const bentoMetrics = [
   { label: "Active Production Apps", value: "4+", icon: Layers, note: "Built & deployed" },
   { label: "Daily Active Users", value: "100+", icon: Users, note: "Mess Menu App" },
-  { label: "Systems & Algorithms", value: "C++ / TS", icon: Code2, note: "Core focus" },
+  { label: "US Tech Enterprise", value: "Zones", icon: Briefcase, note: "SMB Account Manager" },
   { label: "Academic Foundation", value: "NUST", icon: GraduationCap, note: "SEECS CS '29" }
 ];
 
@@ -63,7 +63,7 @@ export default function About() {
                   I started in low-level <strong className="text-text-primary">C++</strong> building algorithmic foundations, memory management logic, and 3D simulation systems. That discipline carried directly into full-stack engineering, where every state update, network roundtrip, and layout repaint is accounted for.
                 </p>
                 <p>
-                  I authored and shipped the <em>Zones Mess Menu</em> platform serving over 100+ daily users with real-time Supabase PostgreSQL synchronization, role-based analytics, and Google OAuth.
+                  At <strong className="text-text-primary">Zones LLC Islamabad</strong>, I worked as an SMB Account Manager for US customers, and authored and shipped the <em>Zones Mess Menu</em> platform serving over 100+ daily users with real-time Supabase PostgreSQL synchronization, role-based analytics, and Google OAuth.
                 </p>
                 <p>
                   Today, I&apos;m engineering <strong className="text-text-primary">SAFAR</strong>, an emerald-themed ride-sharing Android application in Kotlin Jetpack Compose and Firebase, while deepening my algorithmic mastery across DSA and Deep Learning.
@@ -143,7 +143,7 @@ export default function About() {
             </div>
 
             <div className="mt-6 flex items-center gap-2 text-xs text-text-muted font-mono pt-4 border-t border-border">
-              <span>Prior: Technical Specialist at SquareTrade-Allstate</span>
+              <span>Prior: SMB Account Manager at Zones LLC · Technical Specialist at Allstate</span>
             </div>
           </motion.div>
 
