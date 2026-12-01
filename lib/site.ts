@@ -17,7 +17,7 @@ export const projects = [
     year: "2026",
     href: "https://zones-mess-menu.vercel.app",
     code: "https://github.com/sa1ffffff/zones_mess_menu",
-    text: "The office dinner menu by day, week and month. People rate each dinner, see how everyone else rated it, and send feedback to the admins. Built for 100+ daily users.",
+    text: "The office dinner menu by day, week and month. People rate each dinner, see how everyone else rated it, and send feedback to the admins. 393 visitors in its first month.",
     stack: ["React", "TypeScript", "TanStack Router", "Supabase", "PostgreSQL"]
   },
   {
