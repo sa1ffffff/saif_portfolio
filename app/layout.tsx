@@ -10,11 +10,11 @@ const sans = Instrument_Sans({ subsets: ["latin"], display: "swap", variable: "-
 const urdu = localFont({ src: "../assets/fonts/nastaliq-subset.woff2", display: "swap", variable: "--font-urdu" });
 
 const description =
-  "Saifullah Waseem builds Safar, a carpooling app for Pakistan, along with Zones Mess Menu and Nana Herbiotics. Computer science at NUST, Islamabad.";
+  "Full-stack and Android developer studying computer science at NUST SEECS, Islamabad. Maker of Safar, Zones Mess Menu and Nana Herbiotics.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://saifullahwaseem.dev"),
-  title: { default: "Saifullah Waseem", template: "%s · Saifullah Waseem" },
+  title: { default: "Saifullah Waseem, full-stack and Android developer", template: "%s · Saifullah Waseem" },
   description,
   authors: [{ name: "Saifullah Waseem", url: "https://saifullahwaseem.dev" }],
   alternates: { canonical: "/" },
@@ -30,11 +30,25 @@ export const metadata: Metadata = {
   icons: { icon: "/favicon.svg" }
 };
 
-export const viewport: Viewport = { themeColor: "#f4f4f1", viewportFit: "cover" };
+export const viewport: Viewport = {
+  viewportFit: "cover",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#f6f6f3" },
+    { media: "(prefers-color-scheme: dark)", color: "#101217" }
+  ]
+};
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${sans.variable} ${urdu.variable}`}>
+    <html lang="en" className={`${sans.variable} ${urdu.variable}`} suppressHydrationWarning>
+      <head>
+        {/* Sets the theme before first paint. */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{var t=localStorage.getItem("theme");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}`
+          }}
+        />
+      </head>
       <body>
         <a href="#main" className="skip-link">Skip to content</a>
         {children}

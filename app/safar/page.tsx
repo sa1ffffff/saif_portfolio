@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { Footer, Header } from "@/components/Chrome";
+import { Footer } from "@/components/Chrome";
 import MatchLab from "@/components/MatchLab";
+import Nav from "@/components/Nav";
 import Phone from "@/components/Phone";
 import ThemeCompare from "@/components/ThemeCompare";
 import Walkthrough from "@/components/Walkthrough";
@@ -32,7 +33,7 @@ const decisions = [
 export default function SafarPage() {
   return (
     <div className="safar">
-      <Header />
+      <Nav fixed />
       <main id="main">
         <section className="s-hero">
           <div className="s-hero-copy">
