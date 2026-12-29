@@ -31,7 +31,13 @@ export const projects = [
   }
 ];
 
-export const experience = [
+export const experience: { date: string; title: string; place: string; details: string[] }[] = [
+  {
+    date: "Present",
+    title: "Product Intern",
+    place: "ImagineArt",
+    details: []
+  },
   {
     date: "Sep 2025 – Present",
     title: "B.S. Computer Science",

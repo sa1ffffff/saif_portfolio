@@ -17,8 +17,8 @@ export default function Home() {
           </h1>
           <div className="hero-side">
             <p>
-              I study computer science at NUST SEECS in Islamabad and build web apps and Android apps that people use. I’m
-              open to internships and engineering roles.
+              I’m a product intern at ImagineArt and study computer science at NUST SEECS in Islamabad. I build web apps
+              and Android apps that people use, and I’m open to internships and engineering roles.
             </p>
             <div className="actions">
               <a className="button" href="#work">See my work</a>
@@ -84,8 +84,8 @@ export default function Home() {
               </p>
               <p>
                 At Zones in Islamabad I worked as an account manager for US customers, and built the Mess Menu app my
-                coworkers used to see and rate dinner. Now most of my time goes to Safar, alongside algorithms and deep
-                learning.
+                coworkers used to see and rate dinner. Now I’m a product intern at ImagineArt. Outside work, most of my
+                time goes to Safar, alongside algorithms and deep learning.
               </p>
             </div>
             <dl className="skills">
